@@ -1,0 +1,9 @@
+﻿任务,负责人Agent,优先级,难度,依赖,完成标准
+创建 Unity 2D 项目,UnityDevAgent,P0,低,无,项目可打开并运行空场景
+实现玩家移动跳跃,UnityDevAgent,P0,中,Unity项目,Player 可左右移动和跳跃
+实现摄像机跟随,UnityDevAgent,P1,低,Player,Camera 平滑跟随 Player
+设计第一关,LevelDesignAgent,P0,中,基础移动,有起点、平台、收集物、终点
+生成主角占位美术,ArtAgent,P1,中,美术Prompt,导入可用角色Sprite
+实现收集物,UnityDevAgent,P0,低,GameManager,触碰后计数+1并消失
+实现敌人巡逻,UnityDevAgent,P1,中,Enemy Prefab,敌人在两点之间移动
+执行MVP测试,QAAgent,P0,中,核心系统,测试清单全部通过

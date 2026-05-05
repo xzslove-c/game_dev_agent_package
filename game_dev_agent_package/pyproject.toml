@@ -1,0 +1,18 @@
+[project]
+name = "mimo-game-dev-agent"
+version = "0.1.0"
+description = "MIMO multi-agent game development prototype"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "rich>=13.0.0",
+    "openai>=1.0.0"
+]
+
+[project.scripts]
+mimo-game-dev = "mimo_game_dev_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

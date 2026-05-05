@@ -1,0 +1,9 @@
+﻿agent_name,title,estimated_input_tokens,estimated_output_tokens,estimated_total_tokens
+ProducerAgent,项目概述与MVP范围,128,225,353
+GameDesignAgent,核心玩法拆解,362,216,578
+UnityDevAgent,Unity工程结构与核心脚本,600,658,1258
+ArtAgent,美术资源需求与AI绘图提示词,1261,523,1784
+LevelDesignAgent,关卡设计方案,1792,191,1983
+AudioAgent,音效与音乐方案,1989,178,2167
+QAAgent,测试方案与验收标准,2175,161,2336
+DocAgent,版本路线与下一步行动,2345,128,2473
